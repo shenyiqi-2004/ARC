@@ -1,0 +1,35 @@
+Arduino贪吃蛇游戏 - 库源码下载链接
+
+========================================
+需要下载的库（3个）
+========================================
+
+1. Adafruit GFX Library (图形库)
+   GitHub: https://github.com/adafruit/Adafruit-GFX-Library
+   下载ZIP: https://github.com/adafruit/Adafruit-GFX-Library/archive/refs/heads/master.zip
+
+2. Adafruit SSD1306 (OLED驱动库)
+   GitHub: https://github.com/adafruit/Adafruit_SSD1306
+   下载ZIP: https://github.com/adafruit/Adafruit_SSD1306/archive/refs/heads/master.zip
+
+3. Adafruit BusIO (总线库，依赖库)
+   GitHub: https://github.com/adafruit/Adafruit_BusIO
+   下载ZIP: https://github.com/adafruit/Adafruit_BusIO/archive/refs/heads/master.zip
+
+========================================
+内置库（无需下载）
+========================================
+
+4. Wire (I2C库) - Arduino IDE自带
+5. SoftwareSerial (软件串口) - Arduino IDE自带
+
+========================================
+使用说明
+========================================
+
+1. 点击上面的"下载ZIP"链接，下载3个库的源码
+2. 解压后打包成一个文件夹，和项目一起提交给老师
+3. 内置库不用管，老师的Arduino IDE里都有
+
+========================================
+
